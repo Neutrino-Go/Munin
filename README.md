@@ -5,7 +5,7 @@
 Munin 是一个 Windows 学习工具。你可以把自己的资料按主题整理起来，用词卡和题目复习，也能在知识地图里找到相关内容。
 
 <p align="center">
-  <a href="https://github.com/Neutrino-Go/Munin/releases/download/v1.0.0/Munin-1.0.0-Windows-x64-Setup.exe"><img src="docs/media/download-windows.zh.png" width="413" alt="下载 Windows 安装程序：Munin 1.0.0，EXE，171 MB"></a>
+  <a href="https://github.com/Neutrino-Go/Munin/releases/download/v1.0.0/Munin-1.0.0-Windows-x64-Setup.exe"><img src="docs/media/download-windows.zh.png" width="413" alt="下载 Windows 安装程序：Munin 1.0.0，EXE，140 MB"></a>
   <a href="https://pan.baidu.com/s/1L6bm67jMs4boc-QaLVsVYA?pwd=LKT1"><img src="docs/media/download-baidu.zh.png" width="294" alt="百度网盘下载，提取码 LKT1"></a>
 </p>
 <p align="center"><sub>Windows x64 · <a href="https://github.com/Neutrino-Go/Munin/releases/download/v1.0.0/Munin-1.0.0-Windows-x64-Setup.exe.sha256">SHA-256 校验值</a> · <a href="https://github.com/Neutrino-Go/Munin/releases/tag/v1.0.0">发行页</a> · 百度网盘提取码 LKT1</sub></p>

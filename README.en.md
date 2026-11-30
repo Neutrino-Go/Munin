@@ -5,7 +5,7 @@
 Munin is a Windows study app. Organize your own study materials, review with flashcards and questions, and explore related ideas on a knowledge map.
 
 <p align="center">
-  <a href="https://github.com/Neutrino-Go/Munin/releases/download/v1.0.0/Munin-1.0.0-Windows-x64-Setup.exe"><img src="docs/media/download-windows.en.png" width="431" alt="Download Munin 1.0.0 for Windows (EXE installer, 171 MB)"></a>
+  <a href="https://github.com/Neutrino-Go/Munin/releases/download/v1.0.0/Munin-1.0.0-Windows-x64-Setup.exe"><img src="docs/media/download-windows.en.png" width="431" alt="Download Munin 1.0.0 for Windows (EXE installer, 140 MB)"></a>
 </p>
 <p align="center"><sub>Windows x64 · <a href="https://github.com/Neutrino-Go/Munin/releases/download/v1.0.0/Munin-1.0.0-Windows-x64-Setup.exe.sha256">SHA-256 checksum</a> · <a href="https://github.com/Neutrino-Go/Munin/releases/tag/v1.0.0">Release page</a> · Mainland China mirror: <a href="https://pan.baidu.com/s/1L6bm67jMs4boc-QaLVsVYA?pwd=LKT1">Baidu Netdisk</a> (code LKT1)</sub></p>
 
