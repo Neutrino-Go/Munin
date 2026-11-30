@@ -1,0 +1,155 @@
+.dialog.report-range-dialog {
+  width: min(492px, 100%);
+}
+
+.report-range {
+  display: grid;
+  gap: 12px;
+}
+
+.report-range button {
+  min-width: 0;
+  min-height: 32px;
+  padding: 4px 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink);
+  font-size: var(--small);
+}
+
+.report-range button:hover:not(:disabled),
+.report-range button[aria-pressed="true"] {
+  border-color: transparent;
+  background: var(--pale);
+  color: var(--purple);
+}
+
+.report-range-presets {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+  gap: 3px;
+  padding: 3px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.report-range-presets button {
+  padding-inline: 4px;
+  border-radius: 7px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.report-range-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 10px;
+}
+
+.report-range-field label {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--muted);
+  font-size: var(--small);
+  font-weight: 650;
+}
+
+.report-range-field.is-active label { color: var(--purple); }
+
+.report-range-input {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding-inline-end: 3px;
+}
+
+.report-range-field.is-active .report-range-input,
+.report-range-input:focus-within { border-color: var(--purple); }
+
+.report-range-input input {
+  width: 0;
+  flex: 1;
+  min-width: 0;
+  min-height: 37px;
+  padding: 6px 2px 6px 9px;
+  border: 0;
+  outline: 0;
+  box-shadow: none;
+  background: transparent;
+  color: var(--ink);
+  font-size: var(--small);
+  font-variant-numeric: tabular-nums;
+}
+
+.report-range-input input:focus-visible { outline: none; }
+.report-range-input button { flex: none; color: var(--purple); }
+.report-range-input .icon, .report-range-month-row .icon { width: 16px; height: 16px; }
+
+.report-range-calendar {
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--surface);
+}
+
+.report-range-month-row {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) auto auto;
+  align-items: center;
+  gap: 3px;
+  margin-bottom: 4px;
+}
+
+.report-range-month-row strong {
+  padding-inline-start: 4px;
+  font-size: var(--small);
+  font-variant-numeric: tabular-nums;
+}
+
+.report-range-month-row button { color: var(--purple); }
+
+.report-range-weekdays, .report-range-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0,1fr));
+  gap: 2px;
+  text-align: center;
+}
+
+.report-range-weekdays span {
+  padding: 4px 0 6px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.report-range-days button {
+  min-height: 31px;
+  padding: 2px 0;
+  border-radius: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.report-range-days button.in-range { background: var(--pale); color: var(--purple); }
+.report-range-days button[aria-current="date"] { box-shadow: inset 0 0 0 1px var(--purple); }
+.report-range-days button[aria-pressed="true"],
+.report-range-days button[aria-pressed="true"]:hover:not(:disabled) {
+  background: var(--primary-bg, #654aff);
+  color: white;
+  font-weight: 700;
+}
+
+.report-range-error { margin: 0; color: var(--warning-text, #b23045); font-size: var(--small); }
+[data-theme="dark"] .report-range-error { color: #ff9eaa; }
+[data-theme="dark"] .report-range-days button[aria-pressed="true"] { background: #684bff; }
+
+@media (max-height: 680px) {
+  .dialog.report-range-dialog { padding-block: 17px; }
+  .report-range-dialog > h2 { margin-bottom: 10px; }
+  .report-range-dialog .dialog-footer { margin-top: 10px; padding-top: 10px; }
+  .report-range { gap: 8px; }
+  .report-range-calendar { padding: 5px; }
+  .report-range-days button { min-height: 25px; }
+}

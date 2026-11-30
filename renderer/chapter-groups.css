@@ -1,0 +1,35 @@
+.chapter-outline-tabs{display:flex;align-items:stretch;gap:5px;margin-bottom:9px}
+.material-detail .chapter-outline-tab{flex:1;min-width:0;min-height:31px;justify-content:center;gap:4px;padding:5px;border:0;border-radius:7px;background:transparent;color:var(--detail-muted);font-size:13px;font-weight:500;white-space:nowrap}
+.material-detail .chapter-outline-tab .icon{width:14px;height:14px}
+.material-detail .chapter-outline-tab:hover,.material-detail .chapter-outline-tab[aria-pressed="true"]{color:var(--detail-accent);background:var(--pale)}
+.material-detail .chapter-outline-tab[aria-pressed="true"]{font-weight:600}
+.chapter-groups-tools{padding:2px 5px 7px}
+.material-detail .chapter-group-create{min-height:32px;width:100%;gap:6px;padding:5px 8px;font-size:13px}
+.material-detail .chapter-group-create .icon{width:15px;height:15px}
+.chapter-groups-tools p,.chapter-group-empty{margin:7px 4px 2px;color:var(--detail-muted);font-size:12px;line-height:1.55}
+.chapter-group-section{margin:2px 0 6px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.chapter-group-section[hidden]{display:none}
+.chapter-group-section summary{display:flex;align-items:center;gap:5px;min-height:34px;padding:5px 7px;border-radius:7px;cursor:pointer;font-size:13px;font-weight:600;list-style:none}
+.chapter-group-section summary::-webkit-details-marker{display:none}
+.chapter-group-section summary:hover{background:var(--detail-hover)}
+.chapter-group-section summary .icon{width:13px;height:13px;color:var(--purple)}
+.chapter-group-section summary .chapter-group-disclosure{width:11px;height:11px;color:var(--detail-muted)}
+.chapter-group-section details[open]>summary .chapter-group-disclosure{transform:rotate(90deg)}
+.chapter-group-section summary span:not(.icon){flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chapter-group-section summary small{color:var(--detail-muted);white-space:nowrap;font-size:11px;font-weight:400}
+.chapter-group-entries{padding:1px 4px 4px}
+.chapter-group-entries .material-detail-chapter{min-height:35px;padding:5px 7px;margin:0 0 2px;font-size:13px}
+.chapter-group-actions{display:flex;gap:3px;justify-content:flex-end;padding:3px 2px 1px}
+.material-detail .chapter-group-icon-button{width:26px;min-height:24px;padding:2px;border:0;border-radius:5px;background:transparent;color:var(--detail-muted)}
+.material-detail .chapter-group-icon-button .icon{width:13px;height:13px}
+.material-detail .chapter-group-icon-button:hover{background:var(--pale);color:var(--detail-accent)}
+.chapter-group-dialog .field{margin-bottom:11px}
+.chapter-group-dialog .muted{margin:0 0 9px}
+.chapter-group-dialog .notice{margin:4px 0 10px}
+.chapter-group-checklist{max-height:245px;min-width:0;margin:0;padding:0;border:1px solid var(--line);border-radius:8px;overflow:auto}
+.chapter-group-checklist legend{padding:0 6px;margin-inline-start:6px;color:var(--muted);font-size:12px}
+.chapter-group-choice{display:flex;align-items:flex-start;gap:8px;padding:8px 10px;color:var(--ink);font-size:14px;line-height:1.45;cursor:pointer;overflow-wrap:anywhere}
+.chapter-group-choice+.chapter-group-choice{border-top:1px solid var(--line)}
+.chapter-group-choice input{flex:none;accent-color:var(--purple);margin-top:3px}
+.chapter-group-choice small{display:block;margin-top:2px;color:var(--muted);font-size:11px}
+.chapter-group-choice.unavailable{color:var(--muted);cursor:default}

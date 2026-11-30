@@ -1,0 +1,277 @@
+.composer-model-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  max-width: 232px;
+  min-height: 32px;
+  padding: 4px 8px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.composer-model-trigger > span:not(.icon) {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.composer-model-trigger > .provider-icon,
+.composer-model-trigger > .composer-model-chevron {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 15px;
+}
+
+.composer-model-trigger:not(:disabled):is(:hover, [aria-expanded="true"]) {
+  color: var(--purple);
+  background: var(--pale);
+  border-color: var(--line);
+}
+
+.composer-model-menu {
+  --model-rail-surface: var(--surface);
+  background: var(--model-rail-surface);
+  min-width: 0;
+  padding: 6px;
+  border-radius: 14px;
+}
+
+.composer-model-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 1px 3px 5px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.composer-model-speed-wrap { display: inline-flex; position: relative; }
+.composer-model-speed-wrap > button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  min-height: 30px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+}
+.composer-model-speed-wrap > button > .icon { width: 16px; height: 16px; }
+.composer-model-speed-wrap > button:disabled { opacity: .45; cursor: default; }
+.composer-model-speed-wrap > button:is(:hover:not(:disabled),[aria-expanded="true"]) {
+  color: var(--purple);
+}
+.composer-model-speed-wrap > button[data-accelerated] {
+  color: var(--purple);
+}
+.composer-model-speed-wrap > button[data-accelerated] > .icon {
+  filter: drop-shadow(0 0 5px #b38dff);
+  animation: composer-boost-spark 360ms ease-out;
+}
+.composer-model-speed-wrap > button[data-accelerated] svg { fill: currentColor; }
+
+.composer-model-speed-menu {
+  position: absolute;
+  z-index: 2;
+  inset: calc(100% + 3px) auto auto 0;
+  width: min(188px, calc(100vw - 42px));
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: 0 8px 20px #17233c24;
+}
+.composer-model-speed-menu .menu-option {
+  min-height: 32px;
+  padding: 4px 8px;
+  gap: 5px;
+  font-size: 12px;
+}
+.composer-model-speed-menu .menu-option[aria-checked="false"] .menu-selection-check { visibility: hidden; }
+.composer-model-speed-menu .menu-option:is(:hover,:focus,[aria-checked="true"]) {
+  background: var(--pale);
+  color: var(--purple);
+}
+
+.composer-model-options {
+  display: grid;
+  gap: 2px;
+  max-height: 200px;
+  overflow: auto;
+}
+
+.composer-model-option {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr) 15px;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 38px;
+  padding: 6px 9px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink);
+  text-align: left;
+  font-size: 13px;
+}
+
+.composer-model-option:is(:hover:not(:disabled), [aria-selected="true"]) {
+  background: var(--pale);
+  color: var(--purple);
+}
+
+.composer-model-option > :is(.icon, img) {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.composer-model-option > span:not(.icon) {
+  display: grid;
+  grid-column: 2;
+  gap: 1px;
+  min-width: 0;
+}
+
+.composer-model-option :is(strong, small) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.composer-model-option small { color: var(--muted); font-size: 11px; }
+.composer-model-option > .composer-model-check { width: 15px; height: 15px; }
+
+.composer-model-settings {
+  display: grid;
+  gap: 6px;
+  margin: 6px 3px 2px;
+  padding: 7px 3px 2px;
+  border-top: 1px solid var(--line);
+}
+
+.composer-model-setting-heading {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 26px;
+  color: var(--purple);
+}
+
+.composer-model-setting-heading > .icon { width: 15px; height: 15px; }
+.composer-model-setting-heading label { color: var(--muted); font-size: 12px; }
+.composer-model-setting-value { margin-left: auto; font-size: 13px; }
+.composer-model-setting-heading button {
+  display: grid;
+  place-items: center;
+  width: 27px;
+  min-height: 26px;
+  padding: 3px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+}
+.composer-model-setting-heading button[data-at-default] { opacity: .55; }
+.composer-model-setting-heading button:hover:not(:disabled) { color: var(--purple); background: var(--pale); }
+.composer-model-setting-heading button > .icon { width: 14px; height: 14px; }
+
+:is(.composer-model-menu, .model-current-card) input[type="range"] {
+  appearance: none;
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 30px;
+  padding: 0;
+  margin: 1px 0 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.composer-model-rail {
+  position: relative;
+  isolation: isolate;
+  --model-position: 0;
+  --model-thumb-size: 26px;
+  --model-progress: calc(var(--model-position) * 100%);
+  /* Follow the thumb center between stops. At either endpoint, fill exactly 0% or 100%. */
+  --model-thumb-center: calc(var(--model-thumb-size) / 2 + (100% - var(--model-thumb-size)) * var(--model-position));
+  --model-fill-end: clamp(
+    calc(round(down, var(--model-position), 1) * 100%),
+    var(--model-thumb-center),
+    calc(round(up, var(--model-position), 1) * 100%)
+  );
+}
+.composer-model-rail::before,
+.composer-model-rail::after,
+.composer-model-rail canvas {
+  position: absolute;
+  inset: 3px 0;
+  border-radius: 999px;
+  pointer-events: none;
+}
+.composer-model-rail::before {
+  content: "";
+  z-index: -2;
+  --groove-top: color-mix(in oklab, var(--model-rail-surface) 91%, black);
+  --groove-middle: color-mix(in oklab, var(--model-rail-surface) 95%, black);
+  --groove-base: color-mix(in oklab, var(--model-rail-surface) 97%, black);
+  --groove-rim: color-mix(in oklab, var(--model-rail-surface) 46%, white);
+  background: linear-gradient(to bottom, var(--groove-top) 0, var(--groove-middle) 28%, var(--groove-base) 88%, var(--groove-rim) 100%);
+  box-shadow: inset 0 1px 2px var(--groove-top);
+}
+[data-theme="dark"] .composer-model-rail::before {
+  --groove-top: color-mix(in oklab, var(--model-rail-surface) 82%, black);
+  --groove-middle: color-mix(in oklab, var(--model-rail-surface) 89%, black);
+  --groove-base: color-mix(in oklab, var(--model-rail-surface) 93%, black);
+  --groove-rim: color-mix(in oklab, var(--model-rail-surface) 88%, white);
+}
+.composer-model-rail::after {
+  content: "";
+  z-index: -1;
+  --model-track-start: color-mix(in srgb,#6255de var(--model-progress),#8ddfff);
+  --model-track-end: color-mix(in srgb,#bf83fa var(--model-progress),#ace9ff);
+  background: linear-gradient(90deg, var(--model-track-start), var(--model-track-end)) left / var(--model-fill-end) 100% no-repeat;
+}
+.composer-model-rail canvas {
+  display: block;
+  right: auto;
+  width: var(--model-fill-end);
+  height: calc(100% - 6px);
+  clip-path: inset(0 round 999px);
+}
+
+@keyframes composer-boost-spark {
+  32% { transform: scale(1.3); filter: drop-shadow(0 0 5px #d8d2ff); }
+}
+
+:is(.composer-model-menu, .model-current-card) input[type="range"]::-webkit-slider-runnable-track {
+  height: 30px;
+  background: transparent;
+}
+:is(.composer-model-menu, .model-current-card) input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  box-sizing: border-box;
+  width: var(--model-thumb-size);
+  height: var(--model-thumb-size);
+  margin-top: 2px;
+  border: 2px solid #8d71ec;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 5px #3d2a7750;
+}
+
+:is(.composer-model-menu, .model-current-card) input[type="range"]:disabled { opacity: .55; cursor: default; }
+.composer-model-scale { display: flex; justify-content: space-between; color: var(--muted); font-size: 10px; }
+@media (prefers-reduced-motion: reduce) {
+  .composer-model-speed-wrap > button[data-accelerated] > .icon { animation: none; }
+}

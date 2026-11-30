@@ -1,0 +1,10 @@
+export const APP_NAME='Munin';
+export const materialRoot=state=>state?.roots?.find(root=>root.id===state.system?.activeMaterialRootId)||state?.roots?.[0];
+export const TYPES=['单选','多选','判断','计算','排序','简答','名词解释'];
+export const TOPICS={band:'能带与界面物理',mos:'MOS器件',ald:'介质沉积与填充',plasma:'等离子体物理',litho:'光刻与图形化',metrology:'量测与工程判断'};
+export const TOPIC_ICONS={band:'BandDiagram',mos:'MOSGate',ald:'Deposition',plasma:'Atom',litho:'Lithography',metrology:'Waves'};
+export const STATUS={draft:'草稿',pendingReview:'待审核',approved:'已审核',returned:'退回修改',needsVerification:'来源待核实',archived:'已归档',active:'进行中',paused:'已暂停',submitted:'已交卷',abandoned:'已放弃',queued:'等待执行',running:'处理中',succeeded:'已完成',failed:'失败',blocked:'等待配置',awaitingConsent:'等待手动发起',uncertain:'结果不确定',cancelled:'已取消',interrupted:'已中断',needsReview:'待复核',correct:'回答正确',incorrect:'需巩固',pending:'待批阅',unanswered:'未作答',saved:'已保存',graded:'已批阅',indexed:'已索引',missing:'文件失联'};
+export const SCOPES={analysis:['所选资料的提取正文与分析范围','带原文依据的资料分析结果','文本与JSON校验'],assistant:['当前问题、最近成功对话与从已导入资料自动检索的相关片段','带真实资料与章节引用的回答；证据不足时区分一般知识','文本与JSON校验'],summary:['当前资料的提取正文，长文按可核对分块发送','带段落依据的知识卡片与摘要；完整核对后采用','文本与JSON校验'],questions:['当前所选章节、题型要求与知识归属','题目、答案、解析和评分点；进入导入审核区','文本与JSON校验'],grading:['本次回答修订、固定题目版本及已审核评分点','分项判定与依据；不确定结果进入待复核','文本与JSON校验'],round:['本轮固定题目、回答及已完成判定','本轮讲评；未批阅内容明确单列','文本与JSON校验'],cover:['你输入的画面描述','候选封面、预览、采用与撤回','图像生成适配器'],icons:['已确认的本地SVG资产','固定主题与子节点图标，不发送网络','本地固定资产'],search:['用户确认的检索词及最少必要上下文','带来源的补充候选，不自动写回','独立搜索适配器']};
+export const clone=x=>structuredClone(x);
+export const uid=()=>crypto.randomUUID();
+export const localDate=input=>{const d=new Date(input??Date.now());return Number.isFinite(+d)?`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`:'';};

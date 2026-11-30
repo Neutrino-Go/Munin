@@ -1,0 +1,206 @@
+.dialog:has([data-topic-editor]) {
+  --topic-editor-inset: clamp(13px, 2.7vw, 22px);
+  width: min(860px, 100%);
+  max-height: min(90vh, calc(100dvh - 24px));
+  padding: 0;
+  border-radius: 15px;
+}
+.dialog:has([data-topic-editor]) > h2 {
+  flex: none;
+  margin: 0;
+  padding: 15px 57px 12px var(--topic-editor-inset);
+  border-bottom: 1px solid var(--line);
+  font-size: 1.3em;
+}
+.dialog:has([data-topic-editor]) > .dialog-close {
+  top: 10px;
+  right: 12px;
+  width: 35px;
+  min-height: 35px;
+  padding: 2px 6px;
+  font-size: 23px;
+}
+.dialog:has([data-topic-editor]) > .dialog-body {
+  flex: 1;
+  margin: 0;
+  padding: 15px var(--topic-editor-inset) 17px;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+}
+.dialog:has([data-topic-editor]) > .dialog-footer {
+  flex: none;
+  gap: 8px;
+  margin: 0;
+  padding: 11px var(--topic-editor-inset) 13px;
+}
+.dialog:has([data-topic-editor]) > .dialog-footer > button {
+  min-width: 86px;
+  min-height: 38px;
+  padding: 6px 13px;
+  font-size: var(--small);
+}
+
+.topic-editor-c[data-topic-editor] {
+  container: topic-editor / inline-size;
+  min-width: 0;
+  --topic-editor-subtle: color-mix(in srgb, var(--muted) 78%, var(--ink));
+  --topic-editor-fill: color-mix(in srgb, var(--bg) 75%, var(--surface));
+}
+.topic-editor-c-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 20px;
+}
+.topic-editor-c :is(.topic-editor-c-fields, .topic-editor-c-section, .topic-editor-c-preview) { min-width: 0; }
+.topic-editor-c-section { display: grid; gap: 9px; }
+.topic-editor-c-section + .topic-editor-c-section { margin-top: 16px; }
+.topic-editor-c-section h3,
+.topic-editor-c-preview-heading h3 {
+  margin: 0;
+  font-size: calc(var(--small) + 1px);
+  line-height: 1.35;
+}
+.topic-editor-c[data-topic-editor] .field {
+  gap: 5px;
+  margin: 0;
+  color: var(--topic-editor-subtle);
+  font-size: calc(var(--small) - 1px);
+}
+.topic-editor-c[data-topic-editor] .field :is(input, .combo-button) {
+  min-height: 41px;
+  padding: 7px 10px;
+  font-size: var(--small);
+  font-weight: 400;
+}
+.topic-editor-c .combo-button > .icon { width: 16px; height: 16px; }
+.topic-editor-c [data-topic-assignment] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 10px;
+}
+.topic-editor-c [data-topic-assignment-subject] > .field + .field { margin-top: 8px; }
+.topic-editor-c-sequence {
+  margin: 0;
+  color: var(--purple);
+  font-size: calc(var(--small) - 2px);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.topic-editor-c-preview-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 9px;
+  margin-bottom: 8px;
+}
+.topic-editor-c-preview-heading [data-topic-editor-number] {
+  color: var(--topic-editor-subtle);
+  font-size: calc(var(--small) - 2px);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.topic-editor-c-card {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--topic-editor-fill);
+}
+.subject-editor-card { padding: 16px; }
+.subject-editor-preview-icon { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.subject-editor-preview-icon .appearance-icon > .icon { width: 34px; height: 34px; }
+.topic-editor-c-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2.65;
+  object-fit: cover;
+  object-position: center;
+  background: var(--pale);
+}
+.topic-editor-c-card-content {
+  position: relative;
+  padding: 0 12px 12px;
+}
+.topic-editor-c-avatar {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  margin-top: -19px;
+  border: 1px solid color-mix(in srgb, var(--purple) 26%, var(--line));
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--purple);
+  box-shadow: 0 1px 3px #17254226;
+}
+.topic-editor-c-avatar > :is(.icon, svg, img) { width: 30px; height: 30px; }
+.topic-editor-c-avatar img { object-fit: contain; }
+.topic-editor-c-preview-name {
+  margin: 5px 0 0;
+  color: var(--ink);
+  font-size: 1em;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.topic-editor-c-preview-scope {
+  min-height: 18px;
+  margin: 3px 0 0;
+  color: var(--topic-editor-subtle);
+  font-size: calc(var(--small) - 2px);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.topic-editor-c-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 9px;
+}
+.topic-editor-c-actions button.action-button {
+  min-height: 33px;
+  padding: 4px 9px;
+  white-space: normal;
+  font-size: calc(var(--small) - 2px);
+}
+.topic-editor-c-actions button.action-button > .icon { width: 15px; height: 15px; }
+.topic-editor-c-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 12px;
+  padding-block: 4px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--topic-editor-fill);
+}
+.topic-editor-c-stat {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0 5px;
+  min-width: 0;
+  min-height: 29px;
+  padding: 4px 7px;
+  color: var(--topic-editor-subtle);
+  font-size: calc(var(--small) - 2px);
+  text-align: center;
+}
+.topic-editor-c-stat + .topic-editor-c-stat { border-inline-start: 1px solid var(--line); }
+.topic-editor-c-stat strong { color: var(--ink); font-size: var(--small); font-variant-numeric: tabular-nums; }
+.topic-editor-c-draft { margin: 0 0 11px; }
+
+@container topic-editor (max-width: 520px) {
+  .topic-editor-c-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .topic-editor-c-section + .topic-editor-c-section { margin-top: 12px; }
+}
+@container topic-editor (max-width: 380px) {
+  .topic-editor-c-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .topic-editor-c-stat:nth-child(3) { border-inline-start: 0; }
+  .topic-editor-c-stat:nth-child(n+3) { border-top: 1px solid var(--line); }
+}
+@media (max-height: 615px) {
+  .dialog:has([data-topic-editor]) > h2 { padding-block: 10px; }
+  .dialog:has([data-topic-editor]) > .dialog-close { top: 5px; }
+  .dialog:has([data-topic-editor]) > .dialog-footer { padding-block: 8px; }
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: zhifu-asset:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-src zhifu-demo:">
+  <title>Munin 1.0.0</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="galaxy.css">
+  <link rel="stylesheet" href="galaxy-reference.css">
+  <link rel="stylesheet" href="assistant-chat.css">
+  <link rel="stylesheet" href="chat-rich-text.css">
+  <link rel="stylesheet" href="home-progress.css">
+  <link rel="stylesheet" href="material-update-workspace.css">
+  <link rel="stylesheet" href="sync-review.css">
+  <link rel="stylesheet" href="question-library.css">
+  <link rel="stylesheet" href="question-detail.css">
+  <link rel="stylesheet" href="asset-library.css">
+  <link rel="stylesheet" href="icon-image-studio.css">
+  <link rel="stylesheet" href="usage-dashboard.css">
+  <link rel="stylesheet" href="term-study.css">
+  <link rel="stylesheet" href="report-overview-activity.css">
+  <link rel="stylesheet" href="learning-report.css">
+  <link rel="stylesheet" href="report-date-range.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="material-detail.css">
+  <link rel="stylesheet" href="chapter-groups.css">
+  <link rel="stylesheet" href="manual-knowledge.css">
+  <link rel="stylesheet" href="material-organization.css">
+  <link rel="stylesheet" href="word-organizer.css">
+  <link rel="stylesheet" href="composer-model-picker.css">
+  <link rel="stylesheet" href="top-notice.css">
+  <link rel="stylesheet" href="knowledge-workflow.css">
+  <link rel="stylesheet" href="search-media.css">
+  <link rel="stylesheet" href="topic-editor.css">
+  <link rel="stylesheet" href="knowledge-point-content.css">
+  <link rel="stylesheet" href="manual-point-editor.css">
+  <link rel="stylesheet" href="manual-point-table.css">
+</head>
+<body>
+  <div id="app" data-theme="light">
+    <header class="titlebar">
+      <div class="brand"><img src="assets/brand.png" alt=""><strong>Munin</strong></div>
+      <div class="global-search"><span id="search-icon" aria-hidden="true"></span><input id="global-search" type="search" placeholder="搜索知识点、资料、题目或视觉内容" aria-label="全局搜索"><kbd>Enter</kbd></div>
+      <button class="action-button" id="assistant-toggle" data-action="assistant.toggle" aria-expanded="false" aria-controls="assistant-panel" aria-label="学习助手 · 未连接模型"></button>
+      <div class="window-controls" role="group" aria-label="窗口控制"><button type="button" data-action="window" data-value="minimize" aria-label="最小化">─</button><button type="button" data-action="window" data-value="maximize" aria-label="最大化或还原">□</button><button type="button" data-action="window" data-value="close" aria-label="关闭">×</button></div>
+    </header>
+    <div class="app-shell"><nav id="sidebar" aria-label="主导航"></nav><div class="content-shell"><div id="mode-banner" hidden></div><main id="main" tabindex="-1"></main><footer id="statusbar"><span>本地资料与学习记录</span><span id="save-state" role="status"></span></footer></div></div>
+    <aside id="assistant-panel" hidden aria-labelledby="assistant-title"></aside>
+    <div id="assistant-resizer" role="separator" aria-orientation="vertical" aria-controls="assistant-panel" aria-label="调整学习助手宽度" title="拖动调整宽度 · 双击恢复默认" tabindex="0" hidden></div>
+    <div id="layers"></div><div id="toasts" aria-live="polite"></div>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

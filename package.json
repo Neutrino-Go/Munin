@@ -1,0 +1,26 @@
+{
+  "name": "munin",
+  "productName": "Munin",
+  "displayName": "Munin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "离线优先的学习资料与复习桌面应用",
+  "main": "src/main.cjs",
+  "scripts": {
+    "start": "node scripts/start.cjs",
+    "test": "node --test --test-concurrency=4 tests/*.test.cjs",
+    "check": "node scripts/check.cjs",
+    "package:win": "node scripts/package.cjs"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "0.9.12",
+    "jszip": "3.10.2"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.0",
+    "electron": "45.0.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

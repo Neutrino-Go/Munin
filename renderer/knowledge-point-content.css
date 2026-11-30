@@ -1,0 +1,22 @@
+.knowledge-point-body { min-width: 0; margin-block: 14px 20px; }
+.knowledge-point-body > .chat-rich-text { color: var(--ink); }
+.knowledge-point-body .chat-rich-text :is(h3, h4, h5, h6) { margin-block: 0.9em 0.42em; }
+.manual-point-inline-source {
+  display: inline;
+  min-height: 0;
+  margin: 0;
+  padding: 0 1px;
+  border: 0;
+  background: transparent;
+  color: var(--purple);
+  font: inherit;
+  text-align: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.19em;
+  overflow-wrap: anywhere;
+  vertical-align: baseline;
+}
+.manual-point-inline-source:hover { background: var(--pale); }
+.manual-point-sources { display: grid; gap: 8px; }
+.manual-point-sources .source-evidence-row p { margin-block: 3px 0; }
+.manual-point-detail > .actions { flex-wrap: wrap; }
